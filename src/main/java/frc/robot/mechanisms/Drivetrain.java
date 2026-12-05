@@ -37,7 +37,7 @@ public class Drivetrain implements Mechanism{
     public Command driveCommand(CommandNiDsXboxController controller) {
         return runRepeatedly(() -> {
             //This is where you get the speeds using the drive function we made; can increase the multiplier as driver improves
-            drive(controller.getLeftY() * 0.2, controller.getRightY() *0.2);
+            drive(controller.getLeftY() * 0.5, controller.getRightY() *0.5);
         })
         .whenExited(this::stop)
         .named("Drive");
