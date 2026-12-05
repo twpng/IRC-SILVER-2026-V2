@@ -22,8 +22,8 @@ public class RobotContainer {
   }
 
   private void configureBindings() {
-    armUpButton.whileTrue(arm.liftCommand(0.40));
-    armDownButton.whileTrue(arm.liftCommand(-0.40));
+    armUpButton.whileTrue(arm.liftCommand(0.35));
+    armDownButton.whileTrue(arm.liftCommand(-0.35));
   }
 
   public Command getAutonomousCommand() {
